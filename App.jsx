@@ -6,8 +6,8 @@ import {
 
 // --- 配置資訊 ---
 // 請在此填入您的 Supabase 資訊
-const SUPABASE_URL = ""; 
-const SUPABASE_ANON_KEY = ""; 
+const SUPABASE_URL = "https://loekumnpivivqcoykppz.supabase.co"; 
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxvZWt1bW5waXZpdnFjb3lrcHB6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYzMjk3ODgsImV4cCI6MjA5MTkwNTc4OH0.-k9GRofvdNxYFgRmfCSVkwtSUshcpt73DZ85C4Sv_qk"; 
 
 export default function App() {
   const [view, setView] = useState('order'); 
